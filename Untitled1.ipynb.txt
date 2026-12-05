@@ -1,0 +1,136 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "# ==================================\n",
+        "# TASK MANAGEMENT SYSTEM\n",
+        "# Python Mini Project\n",
+        "# ==================================\n",
+        "\n",
+        "tasks = []\n",
+        "\n",
+        "def add_task():\n",
+        "    task = input(\"Enter your task: \")\n",
+        "    tasks.append(task)\n",
+        "    print(\"Task added successfully!\")\n",
+        "\n",
+        "def view_tasks():\n",
+        "    if not tasks:\n",
+        "        print(\"No tasks available.\")\n",
+        "    else:\n",
+        "        print(\"\\nYour Tasks:\")\n",
+        "        for i, task in enumerate(tasks, 1):\n",
+        "            print(f\"{i}. {task}\")\n",
+        "\n",
+        "def delete_task():\n",
+        "    view_tasks()\n",
+        "    if tasks:\n",
+        "        try:\n",
+        "            num = int(input(\"Enter task number to delete: \"))\n",
+        "            if 1 <= num <= len(tasks):\n",
+        "                removed = tasks.pop(num - 1)\n",
+        "                print(\"Deleted:\", removed)\n",
+        "            else:\n",
+        "                print(\"Invalid task number!\")\n",
+        "        except ValueError:\n",
+        "            print(\"Please enter a valid number.\")\n",
+        "\n",
+        "def main():\n",
+        "    while True:\n",
+        "        print(\"\\n===== TASK MANAGEMENT SYSTEM =====\")\n",
+        "        print(\"1. Add Task\")\n",
+        "        print(\"2. View Tasks\")\n",
+        "        print(\"3. Delete Task\")\n",
+        "        print(\"4. Exit\")\n",
+        "\n",
+        "        choice = input(\"Enter your choice: \")\n",
+        "\n",
+        "        if choice == \"1\":\n",
+        "            add_task()\n",
+        "        elif choice == \"2\":\n",
+        "            view_tasks()\n",
+        "        elif choice == \"3\":\n",
+        "            delete_task()\n",
+        "        elif choice == \"4\":\n",
+        "            print(\"Thank you for using Task Manager!\")\n",
+        "            break\n",
+        "        else:\n",
+        "            print(\"Invalid choice!\")\n",
+        "\n",
+        "if __name__ == \"__main__\":\n",
+        "    main()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rdqgf8j_ius_",
+        "outputId": "8ad3f6b3-71e3-4b5f-9351-0d95048c56ed"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Delete Task\n",
+            "4. Exit\n",
+            "Enter your choice: 1\n",
+            "Enter your task: Complete Python Project\n",
+            "Task added successfully!\n",
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Delete Task\n",
+            "4. Exit\n",
+            "Enter your choice: 2\n",
+            "\n",
+            "Your Tasks:\n",
+            "1. Complete Python Project\n",
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Delete Task\n",
+            "4. Exit\n",
+            "Enter your choice: 3\n",
+            "\n",
+            "Your Tasks:\n",
+            "1. Complete Python Project\n",
+            "Enter task number to delete: 1\n",
+            "Deleted: Complete Python Project\n",
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Delete Task\n",
+            "4. Exit\n",
+            "Enter your choice: 4\n",
+            "Thank you for using Task Manager!\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
