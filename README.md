@@ -1,13 +1,13 @@
 
-Python Task Management System
+# Python Task Management System
 
-Project Overview
+## Project Overview
 
 The Python Task Management System is a simple command-line application that helps users manage their daily tasks efficiently.
 
 Users can add new tasks, view existing tasks, delete tasks, and exit the application.
 
-Features
+## Features
 
 - Add new tasks
 - View all tasks
@@ -15,7 +15,7 @@ Features
 - Input validation for task deletion
 - Simple menu-driven interface
 
-Technologies Used
+## Technologies Used
 
 - Python 3
 - Python Functions
@@ -23,13 +23,13 @@ Technologies Used
 - Loops and Conditional Statements
 - Exception Handling
 
-Project Structure
+## Project Structure
 
 - "task_management.py" – Main Python source code
 - "Task_Management_System.ipynb" – Jupyter Notebook
 - "Untitled1.ipynb.txt" – Python code file
 
-How to Run
+## How to Run
 
 1. Install Python 3.
 2. Download or clone this repository.
