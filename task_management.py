@@ -1,5 +1,4 @@
 
-  
 # ==================================
 # TASK MANAGEMENT SYSTEM
 # Python Mini Project
@@ -8,12 +7,9 @@
 tasks = []
 
 def add_task():
-    task = input("Enter your task: ").strip()
-    if task:
-        tasks.append({"name": task, "completed": False})
-        print("Task added successfully!")
-    else:
-        print("Task cannot be empty!")
+    task = input("Enter your task: ")
+    tasks.append(task)
+    print("Task added successfully!")
 
 def view_tasks():
     if not tasks:
@@ -21,8 +17,7 @@ def view_tasks():
     else:
         print("\nYour Tasks:")
         for i, task in enumerate(tasks, 1):
-            status = "Completed" if task["completed"] else "Pending"
-            print(f"{i}. {task['name']} - {status}")
+            print(f"{i}. {task}")
 
 def delete_task():
     view_tasks()
@@ -31,20 +26,7 @@ def delete_task():
             num = int(input("Enter task number to delete: "))
             if 1 <= num <= len(tasks):
                 removed = tasks.pop(num - 1)
-                print("Deleted:", removed["name"])
-            else:
-                print("Invalid task number!")
-        except ValueError:
-            print("Please enter a valid number.")
-
-def complete_task():
-    view_tasks()
-    if tasks:
-        try:
-            num = int(input("Enter task number to complete: "))
-            if 1 <= num <= len(tasks):
-                tasks[num - 1]["completed"] = True
-                print("Task marked as completed!")
+                print("Deleted:", removed)
             else:
                 print("Invalid task number!")
         except ValueError:
@@ -56,8 +38,7 @@ def main():
         print("1. Add Task")
         print("2. View Tasks")
         print("3. Delete Task")
-        print("4. Mark Task as Completed")
-        print("5. Exit")
+        print("4. Exit")
 
         choice = input("Enter your choice: ")
 
@@ -68,8 +49,6 @@ def main():
         elif choice == "3":
             delete_task()
         elif choice == "4":
-            complete_task()
-        elif choice == "5":
             print("Thank you for using Task Manager!")
             break
         else:
@@ -77,4 +56,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+  
     
