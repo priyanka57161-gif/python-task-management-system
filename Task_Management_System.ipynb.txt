@@ -1,0 +1,225 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "kPklWEs_8FkU",
+        "outputId": "8aa01069-d7bb-4931-858c-fee2120d568e"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Project folder created successfully!\n"
+          ]
+        }
+      ],
+      "source": [
+        "import os\n",
+        "\n",
+        "os.makedirs(\"wipro_task_management\", exist_ok=True)\n",
+        "os.chdir(\"wipro_task_management\")\n",
+        "\n",
+        "print(\"Project folder created successfully!\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "!git clone https://github.com/priyanka57161-gif/python-task-management-system.git\n",
+        "%cd python-task-management-system"
+      ],
+      "metadata": {
+        "id": "COYcSeNB8bgx",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "08c281ca-6e04-4800-ec5b-45bea640b2b4"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Cloning into 'python-task-management-system'...\n",
+            "remote: Enumerating objects: 34, done.\u001b[K\n",
+            "remote: Counting objects: 100% (34/34), done.\u001b[K\n",
+            "remote: Compressing objects: 100% (33/33), done.\u001b[K\n",
+            "remote: Total 34 (delta 14), reused 0 (delta 0), pack-reused 0 (from 0)\u001b[K\n",
+            "Receiving objects: 100% (34/34), 14.68 KiB | 485.00 KiB/s, done.\n",
+            "Resolving deltas: 100% (14/14), done.\n",
+            "/content/python-task-management-system/wipro_task_management/python-task-management-system\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "!python -m unittest -v test_task_manager.py"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ifrkLMdN8ubX",
+        "outputId": "1fc51ce1-5289-4c2e-9bcb-9cf075893688"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "test_add_task (test_task_manager.TestTaskManagementSystem.test_add_task) ... ok\n",
+            "test_complete_task (test_task_manager.TestTaskManagementSystem.test_complete_task) ... ok\n",
+            "test_delete_nonexistent_task (test_task_manager.TestTaskManagementSystem.test_delete_nonexistent_task) ... ok\n",
+            "test_delete_task (test_task_manager.TestTaskManagementSystem.test_delete_task) ... ok\n",
+            "test_empty_task_title (test_task_manager.TestTaskManagementSystem.test_empty_task_title) ... ok\n",
+            "test_update_nonexistent_task (test_task_manager.TestTaskManagementSystem.test_update_nonexistent_task) ... ok\n",
+            "test_update_task (test_task_manager.TestTaskManagementSystem.test_update_task) ... ok\n",
+            "test_view_tasks (test_task_manager.TestTaskManagementSystem.test_view_tasks) ... ok\n",
+            "\n",
+            "----------------------------------------------------------------------\n",
+            "Ran 8 tests in 0.144s\n",
+            "\n",
+            "OK\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "!python task_manager.py"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "SNsxH7Mb86Dx",
+        "outputId": "3453ed20-bc6e-4ac0-baf0-9da4bdd077c7"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Update Task\n",
+            "4. Complete Task\n",
+            "5. Delete Task\n",
+            "6. Exit\n",
+            "Enter your choice: 1\n",
+            "Enter task title: Prepare project documentation\n",
+            "Enter description: Create and update project documentation and README file.\n",
+            "Task added successfully! ID: 1\n",
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Update Task\n",
+            "4. Complete Task\n",
+            "5. Delete Task\n",
+            "6. Exit\n",
+            "Enter your choice: 2\n",
+            "\n",
+            "--- TASK LIST ---\n",
+            "\n",
+            "ID: 1\n",
+            "Title: Prepare project documentation\n",
+            "Description: Create and update project documentation and README file.\n",
+            "Status: Pending\n",
+            "Created At: 2026-12-07 05:23:44\n",
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Update Task\n",
+            "4. Complete Task\n",
+            "5. Delete Task\n",
+            "6. Exit\n",
+            "Enter your choice: 4\n",
+            "Enter task ID: 1\n",
+            "Task marked as completed!\n",
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Update Task\n",
+            "4. Complete Task\n",
+            "5. Delete Task\n",
+            "6. Exit\n",
+            "Enter your choice: 2\n",
+            "\n",
+            "--- TASK LIST ---\n",
+            "\n",
+            "ID: 1\n",
+            "Title: Prepare project documentation\n",
+            "Description: Create and update project documentation and README file.\n",
+            "Status: Completed\n",
+            "Created At: 2026-12-07 05:23:44\n",
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Update Task\n",
+            "4. Complete Task\n",
+            "5. Delete Task\n",
+            "6. Exit\n",
+            "Enter your choice: 3\n",
+            "Enter task ID: 1\n",
+            "Enter new title: Complete Project Documentation\n",
+            "Enter new description: Prepare and maintain project documentation, including feature details and testing results.\n",
+            "Task updated successfully!\n",
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Update Task\n",
+            "4. Complete Task\n",
+            "5. Delete Task\n",
+            "6. Exit\n",
+            "Enter your choice: 5\n",
+            "Enter task ID: 1\n",
+            "Task deleted successfully!\n",
+            "\n",
+            "===== TASK MANAGEMENT SYSTEM =====\n",
+            "1. Add Task\n",
+            "2. View Tasks\n",
+            "3. Update Task\n",
+            "4. Complete Task\n",
+            "5. Delete Task\n",
+            "6. Exit\n",
+            "Enter your choice: 6\n",
+            "Thank you for using Task Management System!\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
