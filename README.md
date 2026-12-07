@@ -1,54 +1,73 @@
-
 # Python Task Management System
 
 ## Project Overview
+The Python Task Management System is a command-line application developed to manage daily tasks efficiently.
 
-The Python Task Management System is a simple command-line application that helps users manage their daily tasks efficiently.
-
-Users can add new tasks, view existing tasks, delete tasks, and exit the application.
+It allows users to create, view, update, complete, and delete tasks with persistent storage using SQLite.
 
 ## Features
-
 - Add new tasks
-- View all tasks
-- Delete tasks by task number
-- Input validation for task deletion
-- Simple menu-driven interface
+- View all available tasks
+- Update existing task details
+- Mark tasks as completed
+- Delete tasks
+- Validate user inputs
+- Handle application and database errors
+- Store task information using SQLite
 
 ## Technologies Used
-
 - Python 3
-- Python Functions
-- Lists
-- Loops and Conditional Statements
-- Exception Handling
+- SQLite
+- SQL
+- Python unittest
+- Git and GitHub
 
 ## Project Structure
 
-- "task_management.py" – Main Python source code
-- "Task_Management_System.ipynb" – Jupyter Notebook
-- "Untitled1.ipynb.txt" – Python code file
+python-task-management-system/
+- task_manager.py
+- test_task_manager.py
+- task_management.py
+- Task_Management_System.ipynb
+- README.md
 
 ## How to Run
 
 1. Install Python 3.
-2. Download or clone this repository.
-3. Open the project folder.
-4. Run the following command:
+2. Clone or download this repository.
+3. Open the project directory.
+4. Run the application:
 
-python task_management.py
+```bash
+python task_manager.py
+```
 
-Learning Outcomes
+## How to Run Unit Tests
 
-- Understanding Python programming fundamentals
-- Working with lists and functions
-- Implementing CRUD operations
-- Handling user input and exceptions
+Execute the following command:
 
-Author
+```bash
+python -m unittest -v test_task_manager.py
+```
 
+## Testing
+
+The application includes unit tests to verify:
+- Task creation
+- Task retrieval
+- Task updating
+- Task completion
+- Task deletion
+- Input validation
+- Invalid task handling
+
+## Learning Outcomes
+- Python application development
+- SQLite database integration
+- CRUD operations
+- Unit testing
+- Input validation and exception handling
+- Technical documentation
+
+## Author
 Priyanka Erla
-
-Project Type
-
-Python Mini Project
